@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+<title>Happy Raksha Bandhan ❤️ — Meri Pyari Behan Ritika</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Baloo+2:wght@400;500;600;700;800&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   TOKENS
+   ========================================================= */
+:root{
+  --rose:#e94584;
+  --rose-deep:#c22a68;
+  --rose-gold:#d9a5a0;
+  --rose-gold-light:#f3d5cf;
+  --red:#c8355a;
+  --purple:#6b3fa0;
+  --purple-deep:#3c1e63;
+  --gold:#f0c05a;
+  --gold-bright:#ffd97a;
+  --white:#fff8f6;
+  --ink:#3a1230;
+  --night:#160821;
+  --night2:#2a1140;
+  --glass:rgba(255,255,255,0.14);
+  --glass-border:rgba(255,255,255,0.28);
+  --font-display:'Marcellus', 'Cormorant Garamond', serif;
+  --font-hindi:'Baloo 2', 'Mukta', sans-serif;
+  --font-body:'Cormorant Garamond', serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+[data-theme="dark"]{
+  --white:#1b0d24;
+  --ink:#f3e3ec;
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:var(--font-body);
+  background:
+    radial-gradient(ellipse at 20% -10%, rgba(233,69,132,.35), transparent 55%),
+    radial-gradient(ellipse at 90% 10%, rgba(107,63,160,.30), transparent 50%),
+    linear-gradient(180deg,#fff5f7 0%, #fdeef4 25%, #f6e6f4 55%, #f2e0ee 100%);
+  color:var(--ink);
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  transition:background .5s ease, color .5s ease;
+}
+[data-theme="dark"] body{
+  background:
+    radial-gradient(ellipse at 20% -10%, rgba(233,69,132,.28), transparent 55%),
+    radial-gradient(ellipse at 90% 10%, rgba(107,63,160,.35), transparent 50%),
+    linear-gradient(180deg,#160821 0%, #1d0c2b 30%, #241033 65%, #170a20 100%);
+}
+h1,h2,h3{font-family:var(--font-display); letter-spacing:.02em; margin:0;}
+.hi{font-family:var(--font-hindi);}
+p{line-height:1.7;}
+a{color:inherit;}
+button{font-family:inherit; cursor:pointer;}
+::selection{background:var(--gold); color:var(--purple-deep);}
+:focus-visible{outline:3px solid var(--gold-bright); outline-offset:3px; border-radius:6px;}
+
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important;}
+}
+.reduced-motion *{animation:none !important; transition:none !important;}
+
+.container{max-width:1180px; margin:0 auto; padding:0 24px;}
+.section{position:relative; padding:110px 0 90px; overflow:hidden;}
+.eyebrow{
+  display:inline-flex; align-items:center; gap:10px;
+  font-family:var(--font-hindi); font-size:.85rem; letter-spacing:.18em; text-transform:uppercase;
+  color:var(--rose-deep); font-weight:600; margin-bottom:18px;
+}
+[data-theme="dark"] .eyebrow{color:var(--gold-bright);}
+.eyebrow::before{content:''; width:26px; height:2px; background:var(--gold); display:inline-block;}
+.section-title{
+  font-size:clamp(2rem, 4.2vw, 3.1rem);
+  margin-bottom:16px;
+  background:linear-gradient(100deg, var(--red), var(--rose), var(--purple));
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.section-sub{
+  font-family:var(--font-hindi); font-size:1.15rem; color:var(--ink); opacity:.8; max-width:640px;
+}
+.glass{
+  background:var(--glass);
+  border:1px solid var(--glass-border);
+  backdrop-filter:blur(18px) saturate(140%);
+  -webkit-backdrop-filter:blur(18px) saturate(140%);
+  border-radius:24px;
+}
+.glow-btn{
+  position:relative; border:none; border-radius:999px; padding:16px 38px;
+  font-family:var(--font-hindi); font-weight:700; font-size:1.05rem; color:#fff;
+  background:linear-gradient(120deg, var(--red), var(--rose), var(--purple));
+  background-size:200% 200%;
+  box-shadow:0 10px 34px rgba(200,53,90,.4), 0 0 0 rgba(240,192,90,0);
+  transition:transform .35s var(--ease), box-shadow .35s var(--ease), background-position .6s ease;
+}
+.glow-btn:hover{
+  transform:translateY(-3px) scale(1.03);
+  box-shadow:0 16px 44px rgba(200,53,90,.5), 0 0 30px rgba(240,192,90,.55);
+  background-position:100% 50%;
+}
+.glow-btn:active{transform:translateY(0) scale(.98);}
+.chip-btn{
+  border:1px solid var(--glass-border); background:var(--glass); color:var(--ink);
+  padding:10px 20px; border-radius:999px; font-family:var(--font-hindi); font-weight:600; font-size:.95rem;
+  transition:.3s var(--ease);
+}
+.chip-btn:hover{background:rgba(255,255,255,.32); transform:translateY(-2px);}
+
+/* =========================================================
+   PASSWORD LOCK SCREEN
+   ========================================================= */
+#lockScreen{
+  position:fixed; inset:0; z-index:9999;
+  display:flex; align-items:center; justify-content:center;
+  background:
+    radial-gradient(circle at 30% 20%, rgba(233,69,132,.5), transparent 45%),
+    radial-gradient(circle at 75% 80%, rgba(107,63,160,.55), transparent 50%),
+    linear-gradient(160deg,#1c0a2b, #3c1030 60%, #160821);
+  transition:opacity 1s var(--ease), visibility 1s;
+}
+#lockScreen.hidden{opacity:0; visibility:hidden; pointer-events:none;}
+.lock-particles{position:absolute; inset:0; overflow:hidden; pointer-events:none;}
+.lock-card{
+  position:relative; z-index:2; text-align:center; max-width:440px; width:92%;
+  padding:52px 34px; border-radius:28px;
+  animation:floatCard 6s ease-in-out infinite;
+}
+@keyframes floatCard{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+.lock-heart{font-size:2.6rem; margin-bottom:10px; animation:pulseHeart 1.8s ease-in-out infinite;}
+@keyframes pulseHeart{0%,100%{transform:scale(1);}50%{transform:scale(1.18);}}
+.lock-card h1{
+  font-family:var(--font-hindi); color:#fff; font-size:1.5rem; line-height:1.5; margin-bottom:8px;
+  text-shadow:0 0 18px rgba(233,69,132,.7);
+}
+.lock-card p.lock-sub{color:var(--gold-bright); font-family:var(--font-hindi); margin-bottom:28px; opacity:.9;}
+#lockForm{display:flex; flex-direction:column; gap:16px;}
+#pwInput{
+  padding:16px 20px; border-radius:16px; border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.08); color:#fff; font-size:1.05rem; text-align:center;
+  letter-spacing:.12em; font-family:var(--font-hindi);
+}
+#pwInput::placeholder{color:rgba(255,255,255,.55);}
+#pwInput:focus{border-color:var(--gold-bright); background:rgba(255,255,255,.14);}
+#lockError{color:#ffb4c6; font-family:var(--font-hindi); font-size:.9rem; min-height:20px;}
+.lock-hint{margin-top:18px; font-size:.78rem; color:rgba(255,255,255,.45); font-family:var(--font-hindi);}
+
+/* =========================================================
+   CINEMATIC INTRO
+   ========================================================= */
+#intro{
+  position:fixed; inset:0; z-index:9998; background:linear-gradient(180deg,#0c0417, #180a29 55%, #200e35);
+  opacity:0; visibility:hidden; transition:opacity 1.2s ease;
+  overflow:hidden;
+}
+#intro.active{opacity:1; visibility:visible;}
+#intro.fading{opacity:0;}
+#introCanvas{position:absolute; inset:0; width:100%; height:100%;}
+.moon{
+  position:absolute; top:8%; right:12%; width:90px; height:90px; border-radius:50%;
+  background:radial-gradient(circle at 35% 35%, #fff9e6, var(--gold) 70%);
+  box-shadow:0 0 60px 20px rgba(240,192,90,.45);
+}
+.cloud{position:absolute; opacity:.5; filter:blur(1px);}
+.cloud svg{width:160px;}
+#skipIntro{
+  position:absolute; top:22px; right:22px; z-index:5; background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.3); color:#fff; padding:9px 18px; border-radius:999px;
+  font-family:var(--font-hindi); font-size:.85rem;
+}
+.airplane{
+  position:absolute; top:38%; left:-8%; font-size:2.6rem; z-index:4; cursor:pointer;
+  filter:drop-shadow(0 0 14px rgba(240,192,90,.85));
+  transition:transform .15s;
+}
+.airplane:hover{transform:scale(1.15);}
+.airplane-trail{
+  position:absolute; top:calc(38% + 14px); left:0; height:3px; z-index:3;
+  background:linear-gradient(90deg, transparent, rgba(240,192,90,.85));
+  border-radius:3px; filter:blur(1px);
+}
+.intro-reveal{
+  position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center;
+  text-align:center; padding:20px; opacity:0; transform:translateY(24px); transition:opacity 1.1s var(--ease), transform 1.1s var(--ease);
+  z-index:6;
+}
+.intro-reveal.show{opacity:1; transform:translateY(0);}
+.intro-reveal h1{
+  font-family:var(--font-hindi); font-size:clamp(1.9rem,6vw,3.4rem); color:#fff; font-weight:800;
+  text-shadow:0 0 30px rgba(233,69,132,.85), 0 0 60px rgba(240,192,90,.5);
+  margin-bottom:14px;
+}
+.intro-reveal h2{
+  font-family:var(--font-hindi); font-size:clamp(1.3rem,4vw,2rem); color:var(--gold-bright); margin-bottom:22px;
+}
+.intro-reveal p{font-family:var(--font-hindi); color:rgba(255,255,255,.85); max-width:520px; font-size:1.1rem; margin-bottom:34px;}
+
+/* =========================================================
+   MUSIC PLAYER
+   ========================================================= */
+#musicPlayer{
+  position:fixed; bottom:22px; right:22px; z-index:500;
+  display:flex; align-items:center; gap:10px; padding:10px 14px; border-radius:999px;
+  transition:opacity .6s ease, transform .6s ease;
+}
+#musicPlayer.hide{opacity:0; transform:translateY(20px); pointer-events:none;}
+.music-note{font-family:var(--font-hindi); font-size:.82rem; white-space:nowrap; max-width:140px; overflow:hidden; text-overflow:ellipsis;}
+#musicPlayer button{
+  width:38px; height:38px; border-radius:50%; border:none; display:flex; align-items:center; justify-content:center;
+  background:linear-gradient(135deg, var(--rose), var(--purple)); color:#fff; font-size:1rem;
+}
+#volRange{width:70px; accent-color:var(--rose);}
+
+/* =========================================================
+   TOP BAR / NAV
+   ========================================================= */
+#scrollProgress{position:fixed; top:0; left:0; height:4px; background:linear-gradient(90deg,var(--red),var(--rose),var(--gold)); z-index:900; width:0%;}
+header#mainNav{
+  position:fixed; top:4px; left:0; right:0; z-index:800;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:14px 26px; opacity:0; transform:translateY(-16px); pointer-events:none;
+  transition:opacity .8s ease, transform .8s ease, background .3s ease;
+}
+header#mainNav.show{opacity:1; transform:translateY(0); pointer-events:auto;}
+header#mainNav.scrolled{background:rgba(255,246,248,.75); backdrop-filter:blur(14px);}
+[data-theme="dark"] header#mainNav.scrolled{background:rgba(22,8,33,.75);}
+.brand{font-family:var(--font-hindi); font-weight:700; color:var(--rose-deep); font-size:1.05rem; display:flex; gap:8px; align-items:center;}
+[data-theme="dark"] .brand{color:var(--gold-bright);}
+nav#navLinks{display:flex; gap:4px; align-items:center;}
+nav#navLinks a{
+  font-family:var(--font-hindi); font-size:.85rem; font-weight:600; padding:9px 13px; border-radius:999px;
+  text-decoration:none; color:var(--ink); opacity:.8; transition:.25s;
+}
+nav#navLinks a:hover{opacity:1; background:var(--glass);}
+.nav-controls{display:flex; align-items:center; gap:8px;}
+.icon-btn{
+  width:38px; height:38px; border-radius:50%; border:1px solid var(--glass-border); background:var(--glass);
+  display:flex; align-items:center; justify-content:center; font-size:1rem;
+}
+#hamburger{display:none; flex-direction:column; gap:5px; width:38px; height:38px; border-radius:50%; border:1px solid var(--glass-border); background:var(--glass); align-items:center; justify-content:center;}
+#hamburger span{width:16px; height:2px; background:var(--ink); border-radius:2px;}
+#mobileMenu{
+  position:fixed; top:0; right:0; height:100%; width:78%; max-width:320px; z-index:850;
+  background:linear-gradient(160deg, rgba(255,246,248,.98), rgba(243,213,207,.98));
+  transform:translateX(100%); transition:transform .5s var(--ease);
+  padding:90px 30px; display:flex; flex-direction:column; gap:6px;
+}
+[data-theme="dark"] #mobileMenu{background:linear-gradient(160deg, rgba(28,12,40,.98), rgba(60,26,60,.98));}
+#mobileMenu.open{transform:translateX(0);}
+#mobileMenu a{font-family:var(--font-hindi); font-weight:600; padding:12px 6px; text-decoration:none; color:var(--ink); border-bottom:1px solid var(--glass-border);}
+#menuOverlay{position:fixed; inset:0; background:rgba(0,0,0,.4); z-index:840; opacity:0; visibility:hidden; transition:.4s;}
+#menuOverlay.open{opacity:1; visibility:visible;}
+
+/* =========================================================
+   HOME
+   ========================================================= */
+#home{min-height:100vh; display:flex; align-items:center; padding-top:130px;}
+.hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:60px; align-items:center;}
+.hero-heading{font-size:clamp(2.4rem,5.5vw,4rem); margin-bottom:10px;}
+.hero-hindi-sub{font-family:var(--font-hindi); font-size:1.4rem; color:var(--purple); font-weight:600; margin-bottom:22px;}
+[data-theme="dark"] .hero-hindi-sub{color:var(--rose-gold-light);}
+.hero-msg{font-family:var(--font-hindi); font-size:1.2rem; font-style:normal; opacity:.85; margin-bottom:36px; max-width:460px;}
+.hero-portrait{
+  position:relative; aspect-ratio:1/1.1; border-radius:32px; overflow:hidden;
+  background:linear-gradient(145deg, var(--rose-gold-light), var(--rose), var(--purple));
+  display:flex; align-items:center; justify-content:center; text-align:center;
+}
+.hero-portrait .ph-txt{font-family:var(--font-hindi); color:#fff; font-weight:700; font-size:1.1rem; padding:0 30px; text-shadow:0 2px 12px rgba(0,0,0,.25);}
+.hero-portrait::after{
+  content:''; position:absolute; inset:0;
+  background:radial-gradient(circle at 30% 20%, rgba(255,255,255,.35), transparent 45%);
+}
+.hero-rakhi{position:absolute; font-size:2.6rem; top:-14px; right:24px; animation:sway 4s ease-in-out infinite;}
+@keyframes sway{0%,100%{transform:rotate(-8deg);}50%{transform:rotate(8deg);}}
+.float-hearts-layer{position:absolute; inset:0; pointer-events:none; overflow:hidden; z-index:0;}
+.float-heart{position:absolute; bottom:-40px; font-size:1.4rem; animation:floatUp linear infinite; opacity:.75;}
+@keyframes floatUp{0%{transform:translateY(0) translateX(0) rotate(0);opacity:0;}10%{opacity:.8;}100%{transform:translateY(-115vh) translateX(var(--drift,20px)) rotate(30deg);opacity:0;}}
+
+/* =========================================================
+   GALLERY
+   ========================================================= */
+.gallery-grid{
+  columns:3 260px; column-gap:18px;
+}
+.gallery-item{
+  break-inside:avoid; margin-bottom:18px; border-radius:20px; overflow:hidden; position:relative; cursor:pointer;
+  box-shadow:0 10px 26px rgba(60,20,50,.14);
+}
+.gallery-item .ph{
+  width:100%; aspect-ratio:var(--ar, 1); display:flex; align-items:center; justify-content:center;
+  background:linear-gradient(145deg, var(--c1), var(--c2)); color:#fff; font-family:var(--font-hindi);
+  font-weight:600; text-align:center; padding:14px; transition:transform .5s var(--ease);
+}
+.gallery-item:hover .ph{transform:scale(1.08);}
+.gallery-item .cap{
+  position:absolute; left:0; right:0; bottom:0; padding:12px 14px; font-family:var(--font-hindi); font-size:.82rem;
+  color:#fff; background:linear-gradient(0deg, rgba(0,0,0,.55), transparent);
+}
+.gallery-quote{font-family:var(--font-hindi); text-align:center; margin-top:34px; font-size:1.15rem; opacity:.85;}
+#lightbox{
+  position:fixed; inset:0; background:rgba(10,3,15,.92); z-index:950; display:flex; align-items:center; justify-content:center;
+  opacity:0; visibility:hidden; transition:.4s;
+}
+#lightbox.open{opacity:1; visibility:visible;}
+#lightbox .lb-inner{width:min(560px,88vw); aspect-ratio:1; border-radius:24px; display:flex; align-items:center; justify-content:center; color:#fff; font-family:var(--font-hindi); font-weight:600; text-align:center; padding:30px;}
+.lb-btn{position:absolute; top:50%; transform:translateY(-50%); background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.3); color:#fff; width:46px; height:46px; border-radius:50%; font-size:1.2rem;}
+#lbPrev{left:4%;} #lbNext{right:4%;}
+#lbClose{position:absolute; top:20px; right:24px; background:transparent; border:none; color:#fff; font-size:1.6rem;}
+
+/* =========================================================
+   QUOTES
+   ========================================================= */
+.quote-carousel{max-width:720px; margin:0 auto; text-align:center; position:relative;}
+.quote-slide{
+  padding:52px 40px; min-height:170px; display:flex; align-items:center; justify-content:center;
+}
+.quote-slide p{
+  font-family:var(--font-hindi); font-size:clamp(1.15rem,2.6vw,1.55rem); font-weight:500; color:var(--ink);
+}
+.quote-controls{display:flex; align-items:center; justify-content:center; gap:20px; margin-top:22px;}
+#quoteCounter{font-family:var(--font-hindi); opacity:.7; font-size:.9rem;}
+
+/* =========================================================
+   CELEBRATION
+   ========================================================= */
+.celeb-btns{display:flex; flex-wrap:wrap; gap:14px; justify-content:center; margin:36px 0;}
+.celeb-hero{text-align:center;}
+canvas#fxCanvas{position:fixed; inset:0; z-index:600; pointer-events:none; width:100%; height:100%;}
+
+/* =========================================================
+   VIRTUAL RAKHI
+   ========================================================= */
+#virtualRakhi{
+  background:linear-gradient(160deg, rgba(233,69,132,.08), rgba(107,63,160,.12));
+}
+.rakhi-stage{
+  position:relative; height:340px; max-width:560px; margin:40px auto 0; border-radius:28px;
+  display:flex; align-items:center; justify-content:space-between; padding:0 40px; overflow:hidden;
+}
+.sib{font-size:4rem; transition:transform 1.4s var(--ease);}
+#sisterHand{transform:translateX(0);}
+#sisterHand.moved{transform:translateX(70px) rotate(-8deg);}
+#brotherHand{transform:translateX(0);}
+#brotherHand.moved{transform:translateX(-40px);}
+.rakhi-thread{
+  position:absolute; left:50%; top:50%; transform:translate(-50%,-50%) scale(0); font-size:2.2rem;
+  transition:transform 1s var(--ease) .6s;
+}
+.rakhi-thread.show{transform:translate(-50%,-50%) scale(1);}
+.rakhi-glow{
+  position:absolute; left:50%; top:50%; width:120px; height:120px; border-radius:50%; transform:translate(-50%,-50%) scale(0);
+  background:radial-gradient(circle, rgba(240,192,90,.75), transparent 70%); transition:transform 1.2s ease 1s;
+}
+.rakhi-glow.show{transform:translate(-50%,-50%) scale(1);}
+.rakhi-text{text-align:center; margin-top:26px; min-height:70px;}
+.rakhi-text p{font-family:var(--font-hindi); font-size:1.2rem; font-weight:600; color:var(--rose-deep); opacity:0; transition:opacity .8s ease;}
+[data-theme="dark"] .rakhi-text p{color:var(--gold-bright);}
+.rakhi-text p.show{opacity:1;}
+.rakhi-cta{text-align:center; margin-top:26px;}
+
+/* =========================================================
+   DISTANCE SECTION
+   ========================================================= */
+#distance{
+  background:linear-gradient(180deg, #150822, #1f0e30 60%, #170a24);
+  color:#f2e4ee;
+}
+#distance .section-title{background:linear-gradient(100deg,#ffb4c6, var(--gold-bright), #d9b8ff); -webkit-background-clip:text; background-clip:text;}
+.distance-scene{position:relative; height:280px; margin:20px 0 40px; border-radius:24px; overflow:hidden; background:linear-gradient(180deg,#0f0619,#1c0d2b);}
+.rain-drop{position:absolute; top:-20px; width:1.5px; height:60px; background:linear-gradient(180deg, transparent, rgba(200,220,255,.55)); animation:fall linear infinite;}
+@keyframes fall{to{transform:translateY(320px);}}
+.d-moon{position:absolute; top:20px; right:30px; width:56px; height:56px; border-radius:50%; background:radial-gradient(circle at 35% 35%, #fff9e6, var(--gold)); box-shadow:0 0 40px 12px rgba(240,192,90,.35);}
+.window-glow{position:absolute; bottom:20px; left:40px; width:56px; height:70px; border:3px solid #6a5678; border-radius:6px; background:rgba(255,214,120,.35); box-shadow:0 0 30px rgba(255,214,120,.5);}
+.distance-text{max-width:640px; font-family:var(--font-hindi); font-size:1.1rem; line-height:2; opacity:.92; white-space:pre-line;}
+.distance-hopeful{margin-top:26px; font-family:var(--font-hindi); font-weight:700; color:var(--gold-bright); font-size:1.2rem;}
+
+/* =========================================================
+   MEMORIES
+   ========================================================= */
+.timeline{position:relative; max-width:760px; margin:40px auto 0; padding-left:26px; border-left:3px solid var(--rose-gold);}
+.tl-card{position:relative; padding:6px 0 34px 26px;}
+.tl-card::before{content:''; position:absolute; left:-38px; top:8px; width:16px; height:16px; border-radius:50%; background:linear-gradient(135deg,var(--red),var(--purple)); box-shadow:0 0 0 4px rgba(233,69,132,.2);}
+.tl-year{font-family:var(--font-hindi); font-weight:700; color:var(--rose-deep); font-size:.85rem; letter-spacing:.08em;}
+[data-theme="dark"] .tl-year{color:var(--gold-bright);}
+.tl-card h3{font-family:var(--font-hindi); font-size:1.2rem; margin:6px 0 8px;}
+.tl-thumb{width:100%; max-width:220px; aspect-ratio:16/10; border-radius:14px; margin-bottom:10px; display:flex; align-items:center; justify-content:center; color:#fff; font-family:var(--font-hindi); font-size:.85rem; text-align:center; padding:8px;}
+.tl-card p{font-family:var(--font-hindi); opacity:.85; font-size:.98rem;}
+
+/* =========================================================
+   GIFTS
+   ========================================================= */
+.gifts-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:20px; margin-top:36px;}
+.gift-box{
+  padding:30px 16px; text-align:center; cursor:pointer; transition:transform .3s var(--ease);
+}
+.gift-box:hover{transform:translateY(-6px);}
+.gift-box.shake{animation:shakeGift .5s;}
+@keyframes shakeGift{0%,100%{transform:rotate(0);}20%{transform:rotate(-8deg);}40%{transform:rotate(8deg);}60%{transform:rotate(-6deg);}80%{transform:rotate(6deg);}}
+.gift-emoji{font-size:2.4rem; margin-bottom:10px; display:block;}
+.gift-label{font-family:var(--font-hindi); font-weight:600; font-size:.95rem;}
+#giftReveal{
+  margin-top:30px; padding:26px; text-align:center; font-family:var(--font-hindi); font-size:1.1rem; min-height:30px;
+  opacity:0; transform:translateY(10px); transition:.5s var(--ease);
+}
+#giftReveal.show{opacity:1; transform:translateY(0);}
+
+/* =========================================================
+   LETTER
+   ========================================================= */
+.letter-paper{
+  max-width:680px; margin:30px auto 0; padding:50px 44px; border-radius:8px;
+  background:
+    repeating-linear-gradient(180deg, transparent 0 38px, rgba(180,140,150,.18) 39px 40px),
+    linear-gradient(160deg,#fffdf7,#fdf3ec);
+  box-shadow:0 20px 50px rgba(90,30,60,.18);
+  color:#4a2436; position:relative;
+}
+[data-theme="dark"] .letter-paper{
+  background:
+    repeating-linear-gradient(180deg, transparent 0 38px, rgba(255,215,220,.08) 39px 40px),
+    linear-gradient(160deg,#2a1330,#33182f);
+  color:#f3dce8;
+}
+.letter-title{font-family:var(--font-hindi); font-weight:700; font-size:1.3rem; text-align:center; margin-bottom:24px; color:var(--rose-deep);}
+[data-theme="dark"] .letter-title{color:var(--gold-bright);}
+#letterBody{font-family:var(--font-hindi); font-size:1.08rem; line-height:2; white-space:pre-line; min-height:260px;}
+.letter-sign{text-align:right; margin-top:24px; font-family:var(--font-hindi); font-weight:700; font-style:italic;}
+.letter-replay{display:flex; justify-content:center; margin-top:24px;}
+
+/* =========================================================
+   SURPRISE
+   ========================================================= */
+#surprise{text-align:center; background:linear-gradient(160deg, rgba(60,26,99,.08), rgba(233,69,132,.10));}
+#surpriseStage{position:relative; min-height:260px; display:flex; align-items:center; justify-content:center; flex-direction:column;}
+.big-heart{font-size:0; transition:font-size 1s var(--ease); filter:drop-shadow(0 0 30px rgba(233,69,132,.7));}
+.big-heart.show{font-size:5rem;}
+#finalMsg{opacity:0; transform:translateY(14px); transition:1s var(--ease); margin-top:24px; max-width:520px;}
+#finalMsg.show{opacity:1; transform:translateY(0);}
+#finalMsg p{font-family:var(--font-hindi); font-size:1.25rem; font-weight:600; color:var(--rose-deep);}
+[data-theme="dark"] #finalMsg p{color:var(--gold-bright);}
+
+/* =========================================================
+   MISC WIDGETS
+   ========================================================= */
+#backToTop{
+  position:fixed; bottom:22px; left:22px; z-index:500; width:44px; height:44px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center; border:none; opacity:0; visibility:hidden; transition:.4s;
+  background:linear-gradient(135deg,var(--rose),var(--purple)); color:#fff; font-size:1.1rem;
+}
+#backToTop.show{opacity:1; visibility:visible;}
+#cursorSparkle{position:fixed; width:8px; height:8px; border-radius:50%; background:var(--gold-bright); pointer-events:none; z-index:9997; opacity:0; box-shadow:0 0 10px var(--gold-bright);}
+.toast-wrap{position:fixed; top:20px; left:50%; transform:translateX(-50%); z-index:9990; display:flex; flex-direction:column; gap:8px; align-items:center;}
+.toast{
+  padding:12px 22px; border-radius:999px; font-family:var(--font-hindi); font-size:.9rem; color:#fff;
+  background:linear-gradient(120deg,var(--rose-deep),var(--purple)); box-shadow:0 8px 22px rgba(0,0,0,.25);
+  opacity:0; transform:translateY(-14px); transition:.4s var(--ease);
+}
+.toast.show{opacity:1; transform:translateY(0);}
+#loadingScreen{
+  position:fixed; inset:0; z-index:9999; background:#160821; display:flex; align-items:center; justify-content:center;
+  transition:opacity .6s ease, visibility .6s;
+}
+#loadingScreen.hidden{opacity:0; visibility:hidden; pointer-events:none;}
+.loader-heart{font-size:2.4rem; animation:pulseHeart 1s ease-in-out infinite;}
+footer{padding:50px 24px; text-align:center; font-family:var(--font-hindi); opacity:.7; font-size:.9rem;}
+
+@media (max-width:880px){
+  nav#navLinks{display:none;}
+  #hamburger{display:flex;}
+  .hero-grid{grid-template-columns:1fr; gap:40px;}
+  .hero-portrait{max-width:320px; margin:0 auto;}
+  .gallery-grid{columns:2 200px;}
+}
+@media (max-width:520px){
+  .gallery-grid{columns:1;}
+  .rakhi-stage{padding:0 16px;}
+  .section{padding:80px 0 60px;}
+}
+</style>
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loadingScreen"><div class="loader-heart">❤️</div></div>
+
+<!-- TOAST CONTAINER -->
+<div class="toast-wrap" id="toastWrap"></div>
+
+<!-- CURSOR SPARKLE -->
+<div id="cursorSparkle"></div>
+
+<!-- ============ 1. PASSWORD LOCK SCREEN ============ -->
+<div id="lockScreen">
+  <div class="lock-particles" id="lockParticles"></div>
+  <div class="lock-card glass">
+    <div class="lock-heart">❤️</div>
+    <h1 class="hi">यह किसी बहुत ख़ास के लिए एक छोटा सा सरप्राइज़ है ❤️<br><span style="font-size:.95rem; opacity:.8;">This is a little surprise for someone very special</span></h1>
+    <p class="lock-sub">Enter Secret Password</p>
+    <form id="lockForm">
+      <input type="password" id="pwInput" placeholder="••••••••" autocomplete="off" aria-label="Secret password">
+      <button type="submit" class="glow-btn">Unlock My Surprise ❤️</button>
+      <div id="lockError" role="alert"></div>
+    </form>
+    <div class="lock-hint hi">Hint: password is set in js — search for RAKHI_PASSWORD</div>
+  </div>
+</div>
+
+<!-- ============ 2. CINEMATIC AIRPLANE INTRO ============ -->
+<div id="intro">
+  <button id="skipIntro" class="hi">Skip Intro ⏭</button>
+  <div class="moon"></div>
+  <canvas id="introCanvas"></canvas>
+  <div class="airplane-trail" id="airplaneTrail"></div>
+  <div class="airplane" id="airplane" tabindex="0" role="button" aria-label="Tap the airplane">✈️</div>
+  <div class="intro-reveal" id="introReveal">
+    <h1 class="hi">HAPPY RAKSHA BANDHAN ❤️</h1>
+    <h2 class="hi">मेरी प्यारी बहन रितिका</h2>
+    <p class="hi">दूर हैं तो क्या हुआ, दिल से हमेशा तुम्हारे पास हूँ।</p>
+    <button class="glow-btn hi" id="enterSiteBtn">वेबसाइट में प्रवेश करें ❤️</button>
+  </div>
+</div>
+
+<!-- Fireworks/Confetti global canvas -->
+<canvas id="fxCanvas"></canvas>
+
+<!-- SCROLL PROGRESS -->
+<div id="scrollProgress"></div>
+
+<!-- ============ 4. NAVIGATION ============ -->
+<header id="mainNav">
+  <div class="brand hi">🪢 रक्षा बंधन</div>
+  <nav id="navLinks">
+    <a href="#home">🏠 Home</a>
+    <a href="#gallery">📸 Gallery</a>
+    <a href="#quotes">💬 Quotes</a>
+    <a href="#celebration">🎉 Celebration</a>
+    <a href="#gifts">🎁 Gifts</a>
+    <a href="#memories">🧠 Memories</a>
+    <a href="#virtualRakhi">🧵 Rakhi</a>
+    <a href="#letter">💌 Letter</a>
+    <a href="#distance">🌙 Distance</a>
+    <a href="#surprise">✨ Surprise</a>
+  </nav>
+  <div class="nav-controls">
+    <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    <button id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div id="menuOverlay"></div>
+<div id="mobileMenu">
+  <a href="#home">🏠 Home</a>
+  <a href="#gallery">📸 Gallery</a>
+  <a href="#quotes">💬 Quotes</a>
+  <a href="#celebration">🎉 Celebration</a>
+  <a href="#gifts">🎁 Gifts</a>
+  <a href="#memories">🧠 Memories</a>
+  <a href="#virtualRakhi">🧵 Virtual Rakhi</a>
+  <a href="#letter">💌 My Letter</a>
+  <a href="#distance">🌙 Distance</a>
+  <a href="#surprise">✨ Surprise</a>
+</div>
+
+<!-- ============ 5. HOME ============ -->
+<section id="home" class="section">
+  <div class="float-hearts-layer" id="heroHearts"></div>
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow hi">Happy Raksha Bandhan</div>
+      <h1 class="hero-heading">Happy Raksha Bandhan ❤️</h1>
+      <div class="hero-hindi-sub hi">मेरी प्यारी बहन रितिका के नाम</div>
+      <p class="hero-msg hi">रिश्ता सिर्फ खून का नहीं,<br>कुछ रिश्ते दिल में हमेशा के लिए बस जाते हैं।</p>
+      <button class="glow-btn hi" id="startCelebrationBtn">Start Celebration 🎉</button>
+    </div>
+    <div class="hero-portrait">
+      <span class="hero-rakhi">🧵</span>
+      <span class="ph-txt hi">रितिका की फोटो<br><span style="font-size:.85rem; opacity:.85;">(images/photo-hero.jpg)</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. GALLERY ============ -->
+<section id="gallery" class="section">
+  <div class="container">
+    <div class="eyebrow hi">यादों का एल्बम</div>
+    <h2 class="section-title">Gallery</h2>
+    <p class="section-sub hi">कुछ तस्वीरें सिर्फ तस्वीरें नहीं होतीं, उनमें पूरी दुनिया बसती है।</p>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox">
+  <button id="lbClose" aria-label="Close">✕</button>
+  <button class="lb-btn" id="lbPrev" aria-label="Previous">‹</button>
+  <div class="lb-inner" id="lbInner"></div>
+  <button class="lb-btn" id="lbNext" aria-label="Next">›</button>
+</div>
+
+<!-- ============ 7. QUOTES ============ -->
+<section id="quotes" class="section">
+  <div class="container">
+    <div class="eyebrow hi">दिल की बातें</div>
+    <h2 class="section-title">Quotes</h2>
+    <div class="quote-carousel glass">
+      <div class="quote-slide"><p class="hi" id="quoteText"></p></div>
+    </div>
+    <div class="quote-controls">
+      <button class="chip-btn" id="quotePrev">‹ Prev</button>
+      <span id="quoteCounter">1 / 5</span>
+      <button class="chip-btn" id="quoteNext">Next ›</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. CELEBRATION ============ -->
+<section id="celebration" class="section">
+  <div class="container celeb-hero">
+    <div class="eyebrow hi" style="justify-content:center;">जश्न मनाएं</div>
+    <h2 class="section-title">Celebration</h2>
+    <p class="section-sub hi" style="margin:0 auto;">बटन दबाओ और जश्न शुरू करो!</p>
+    <div class="celeb-btns">
+      <button class="chip-btn" data-fx="fireworks">🎆 Fireworks</button>
+      <button class="chip-btn" data-fx="confetti">🎉 Confetti</button>
+      <button class="chip-btn" data-fx="hearts">❤️ Floating Hearts</button>
+      <button class="chip-btn" data-fx="sparkle">✨ Sparkle Blast</button>
+      <button class="chip-btn" data-fx="full">🎊 Full Celebration</button>
+    </div>
+    <button class="glow-btn hi" id="celebrateBigBtn">Celebrate Raksha Bandhan 🎉</button>
+  </div>
+</section>
+
+<!-- ============ 9. VIRTUAL RAKHI ============ -->
+<section id="virtualRakhi" class="section">
+  <div class="container" style="text-align:center;">
+    <div class="eyebrow hi" style="justify-content:center;">वर्चुअल राखी</div>
+    <h2 class="section-title">Virtual Rakhi</h2>
+    <p class="hi" id="rakhiPre1" style="font-size:1.1rem; opacity:.85;">इस बार राखी बाँधने के लिए पास नहीं हूँ...</p>
+    <p class="hi" id="rakhiPre2" style="font-size:1.05rem; opacity:.75;">लेकिन प्यार की दूरी कहाँ होती है?</p>
+
+    <div class="rakhi-stage glass">
+      <div class="sib" id="sisterHand">👧</div>
+      <div class="rakhi-thread" id="rakhiThread">🧵</div>
+      <div class="rakhi-glow" id="rakhiGlow"></div>
+      <div class="sib" id="brotherHand">🧑</div>
+    </div>
+
+    <div class="rakhi-text">
+      <p id="rakhiLine1" class="hi">राखी बंध गई ❤️</p>
+      <p id="rakhiLine2" class="hi">दूर होकर भी तुम हमेशा मेरे दिल के सबसे करीब हो।</p>
+    </div>
+
+    <div class="rakhi-cta">
+      <button class="glow-btn hi" id="tieRakhiBtn">राखी बाँधो ❤️</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10. DISTANCE ============ -->
+<section id="distance" class="section">
+  <div class="container">
+    <div class="eyebrow hi">दूरी</div>
+    <h2 class="section-title">एक बार फिर... Raksha Bandhan दूर से ही ❤️‍🩹</h2>
+    <div class="distance-scene" id="distanceScene">
+      <div class="d-moon"></div>
+      <div class="window-glow"></div>
+    </div>
+    <p class="distance-text hi">काश आज मैं तुम्हारे पास होता...
+
+हर साल राखी का इंतजार रहता है,
+लेकिन इस बार भी दूरी जीत गई।
+
+ना तुम्हारे हाथों से राखी बंधवा पाया,
+ना तुम्हारे साथ बैठकर मिठाई खा पाया।
+
+लेकिन रितिका,
+दूरी चाहे जितनी हो,
+तुम हमेशा मेरी प्यारी बहन रहोगी।</p>
+    <p class="distance-hopeful hi">✨ और अगली राखी — पास बैठकर मनाएंगे। ✨</p>
+  </div>
+</section>
+
+<!-- ============ 11. MEMORIES ============ -->
+<section id="memories" class="section">
+  <div class="container">
+    <div class="eyebrow hi">यादें</div>
+    <h2 class="section-title">हमारी छोटी-बड़ी यादें ❤️</h2>
+    <div class="timeline" id="timelineList"></div>
+  </div>
+</section>
+
+<!-- ============ 12. GIFTS ============ -->
+<section id="gifts" class="section">
+  <div class="container" style="text-align:center;">
+    <div class="eyebrow hi" style="justify-content:center;">डिजिटल गिफ्ट्स</div>
+    <h2 class="section-title">Gifts</h2>
+    <p class="section-sub hi" style="margin:0 auto;">एक गिफ्ट बॉक्स चुनो 🎁</p>
+    <div class="gifts-grid" id="giftsGrid"></div>
+    <div id="giftReveal" class="glass"></div>
+  </div>
+</section>
+
+<!-- ============ 13. LETTER ============ -->
+<section id="letter" class="section">
+  <div class="container" style="text-align:center;">
+    <div class="eyebrow hi" style="justify-content:center;">मेरी कलम से</div>
+    <h2 class="section-title">My Letter</h2>
+    <div class="letter-paper">
+      <div class="letter-title hi">मेरी प्यारी बहन रितिका के नाम ❤️</div>
+      <div id="letterBody" class="hi"></div>
+      <div class="letter-sign hi">तुम्हारा भाई ❤️</div>
+    </div>
+    <div class="letter-replay">
+      <button class="chip-btn" id="replayLetterBtn">Replay Letter ✍️</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 14. SURPRISE ============ -->
+<section id="surprise" class="section">
+  <div class="container">
+    <div class="eyebrow hi" style="justify-content:center;">आखिरी सरप्राइज़</div>
+    <h2 class="section-title">Surprise</h2>
+    <div id="surpriseStage">
+      <div class="big-heart" id="bigHeart">❤️</div>
+      <div id="finalMsg">
+        <p class="hi">रितिका, तुम सिर्फ मेरी बहन नहीं, मेरी जिंदगी की सबसे खूबसूरत यादों में से एक हो। ❤️</p>
+        <p class="hi" style="margin-top:10px;">Happy Raksha Bandhan, Meri Pyari Behan! ❤️</p>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:20px; display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+      <button class="glow-btn hi" id="finalSurpriseBtn">एक आखिरी Surprise खोलो ❤️</button>
+      <button class="chip-btn hi" id="wishBtn">🌟 Make a Wish</button>
+      <button class="chip-btn hi" id="sendRakhiBtn">🧵 Send Rakhi</button>
+      <button class="chip-btn hi" id="shareBtn">🔗 Share</button>
+    </div>
+  </div>
+</section>
+
+<footer class="hi">बनाया गया प्यार से, अपनी प्यारी बहन रितिका के लिए ❤️ · Happy Raksha Bandhan</footer>
+
+<!-- MUSIC PLAYER -->
+<div id="musicPlayer" class="glass">
+  <button id="playPauseBtn" aria-label="Play/Pause">▶️</button>
+  <span class="music-note hi">🎵 हमारी Rakhi की धुन</span>
+  <button id="muteBtn" aria-label="Mute">🔊</button>
+  <input type="range" id="volRange" min="0" max="1" step="0.01" value="0.6" aria-label="Volume">
+</div>
+<audio id="bgAudio" loop preload="none">
+  <source src="sister.mp3" type="audio/mpeg">
+</audio>
+
+<!-- BACK TO TOP -->
+<button id="backToTop" aria-label="Back to top">↑</button>
+
+<script>
+/* =========================================================
+   CONFIG — easy to edit
+   ========================================================= */
+const RAKHI_PASSWORD = "ritika123"; // <-- change this password
+const SISTER_NAME = "रितिका";
+
+/* =========================================================
+   UTIL
+   ========================================================= */
+function toast(msg){
+  const wrap = document.getElementById('toastWrap');
+  const t = document.createElement('div');
+  t.className = 'toast hi';
+  t.textContent = msg;
+  wrap.appendChild(t);
+  requestAnimationFrame(()=> t.classList.add('show'));
+  setTimeout(()=>{ t.classList.remove('show'); setTimeout(()=> t.remove(), 400); }, 2600);
+}
+const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(prefersReduced) document.body.classList.add('reduced-motion');
+
+window.addEventListener('load', ()=>{
+  setTimeout(()=> document.getElementById('loadingScreen').classList.add('hidden'), 400);
+});
+
+/* =========================================================
+   THEME TOGGLE
+   ========================================================= */
+const themeToggle = document.getElementById('themeToggle');
+function setTheme(mode){
+  document.documentElement.setAttribute('data-theme', mode);
+  themeToggle.textContent = mode === 'dark' ? '☀️' : '🌙';
+  localStorage.setItem('rakhi-theme', mode);
+}
+setTheme(localStorage.getItem('rakhi-theme') || 'light');
+themeToggle.addEventListener('click', ()=>{
+  const cur = document.documentElement.getAttribute('data-theme');
+  setTheme(cur === 'dark' ? 'light' : 'dark');
+});
+
+/* =========================================================
+   PASSWORD LOCK
+   ========================================================= */
+const lockScreen = document.getElementById('lockScreen');
+const lockForm = document.getElementById('lockForm');
+const pwInput = document.getElementById('pwInput');
+const lockError = document.getElementById('lockError');
+
+// floating particles on lock screen
+(function initLockParticles(){
+  const wrap = document.getElementById('lockParticles');
+  for(let i=0;i<26;i++){
+    const s = document.createElement('div');
+    const size = 3 + Math.random()*4;
+    s.style.cssText = `position:absolute; left:${Math.random()*100}%; top:${Math.random()*100}%; width:${size}px; height:${size}px; border-radius:50%; background:rgba(255,215,120,${0.3+Math.random()*0.5}); box-shadow:0 0 8px rgba(255,215,120,.7); animation:pulseHeart ${2+Math.random()*3}s ease-in-out infinite; animation-delay:${Math.random()*2}s;`;
+    wrap.appendChild(s);
+  }
+})();
+
+lockForm.addEventListener('submit', (e)=>{
+  e.preventDefault();
+  if(pwInput.value.trim().toLowerCase() === RAKHI_PASSWORD.toLowerCase()){
+    lockError.textContent = '';
+    lockScreen.classList.add('hidden');
+    startIntro();
+  } else {
+    lockError.textContent = 'गलत पासवर्ड — फिर कोशिश करो ❤️';
+    pwInput.value='';
+    lockScreen.querySelector('.lock-card').animate(
+      [{transform:'translateX(0)'},{transform:'translateX(-10px)'},{transform:'translateX(10px)'},{transform:'translateX(0)'}],
+      {duration:350}
+    );
+  }
+});
+
+/* =========================================================
+   CINEMATIC INTRO
+   ========================================================= */
+const intro = document.getElementById('intro');
+const introCanvas = document.getElementById('introCanvas');
+const ictx = introCanvas.getContext('2d');
+const airplane = document.getElementById('airplane');
+const airplaneTrail = document.getElementById('airplaneTrail');
+const introReveal = document.getElementById('introReveal');
+let introStars = [];
+let introRAF;
+
+function resizeIntroCanvas(){
+  introCanvas.width = window.innerWidth;
+  introCanvas.height = window.innerHeight;
+}
+window.addEventListener('resize', resizeIntroCanvas);
+
+function initStars(){
+  introStars = [];
+  const count = Math.floor((window.innerWidth*window.innerHeight)/9000);
+  for(let i=0;i<count;i++){
+    introStars.push({x:Math.random()*introCanvas.width, y:Math.random()*introCanvas.height*.7, r:Math.random()*1.6+.3, tw:Math.random()*Math.PI*2});
+  }
+}
+
+let explosionParticles = [];
+function spawnExplosion(cx, cy){
+  const colors = ['#f0c05a','#e94584','#c8355a','#6b3fa0','#ffd97a','#fff'];
+  for(let i=0;i<140;i++){
+    const angle = Math.random()*Math.PI*2;
+    const speed = 2+Math.random()*7;
+    explosionParticles.push({
+      x:cx, y:cy,
+      vx:Math.cos(angle)*speed, vy:Math.sin(angle)*speed,
+      life:1, decay:0.008+Math.random()*0.012,
+      color:colors[Math.floor(Math.random()*colors.length)],
+      size:2+Math.random()*3, heart: Math.random()<0.18
+    });
+  }
+}
+
+function introLoop(){
+  ictx.clearRect(0,0,introCanvas.width, introCanvas.height);
+  // stars
+  introStars.forEach(s=>{
+    s.tw += 0.02;
+    const alpha = 0.4 + Math.sin(s.tw)*0.4;
+    ictx.fillStyle = `rgba(255,255,255,${Math.max(0,alpha)})`;
+    ictx.beginPath();
+    ictx.arc(s.x, s.y, s.r, 0, Math.PI*2);
+    ictx.fill();
+  });
+  // explosion particles
+  explosionParticles.forEach(p=>{
+    p.x += p.vx; p.y += p.vy; p.vy += 0.04; p.life -= p.decay;
+    if(p.life>0){
+      ictx.globalAlpha = Math.max(p.life,0);
+      if(p.heart){
+        ictx.font = `${p.size*6}px serif`;
+        ictx.fillText('❤', p.x, p.y);
+      } else {
+        ictx.fillStyle = p.color;
+        ictx.beginPath();
+        ictx.arc(p.x,p.y,p.size,0,Math.PI*2);
+        ictx.fill();
+      }
+      ictx.globalAlpha = 1;
+    }
+  });
+  explosionParticles = explosionParticles.filter(p=>p.life>0);
+  introRAF = requestAnimationFrame(introLoop);
+}
+
+let airplaneAnim, airplaneExploded=false;
+function flyAirplane(){
+  let x = -10;
+  const y = 38;
+  airplane.style.top = y+'%';
+  const speed = prefersReduced ? 2.2 : 0.55;
+  function step(){
+    x += speed;
+    airplane.style.left = x+'%';
+    airplaneTrail.style.width = Math.max(0, x)+'%';
+    airplaneTrail.style.left = '0%';
+    if(x < 92 && !airplaneExploded){
+      airplaneAnim = requestAnimationFrame(step);
+    } else if(!airplaneExploded){
+      explodeAirplane();
+    }
+  }
+  airplaneAnim = requestAnimationFrame(step);
+  // auto-explode fallback after 5s regardless
+  setTimeout(()=>{ if(!airplaneExploded) explodeAirplane(); }, prefersReduced ? 800 : 5000);
+}
+
+function explodeAirplane(){
+  if(airplaneExploded) return;
+  airplaneExploded = true;
+  cancelAnimationFrame(airplaneAnim);
+  const rect = airplane.getBoundingClientRect();
+  spawnExplosion(rect.left+rect.width/2, rect.top+rect.height/2);
+  spawnExplosion(rect.left+rect.width/2, rect.top+rect.height/2);
+  airplane.style.transition = 'opacity .3s';
+  airplane.style.opacity = '0';
+  airplaneTrail.style.opacity='0';
+  setTimeout(()=>{
+    introReveal.classList.add('show');
+    launchConfettiBurst();
+  }, 700);
+}
+
+airplane.addEventListener('click', explodeAirplane);
+airplane.addEventListener('keydown', (e)=>{ if(e.key==='Enter' || e.key===' ') explodeAirplane(); });
+document.getElementById('skipIntro').addEventListener('click', finishIntro);
+document.getElementById('enterSiteBtn').addEventListener('click', finishIntro);
+
+function startIntro(){
+  intro.classList.add('active');
+  resizeIntroCanvas();
+  initStars();
+  introRAF = requestAnimationFrame(introLoop);
+  setTimeout(flyAirplane, 900);
+}
+
+function finishIntro(){
+  intro.classList.add('fading');
+  setTimeout(()=>{
+    intro.style.display='none';
+    cancelAnimationFrame(introRAF);
+    document.getElementById('mainNav').classList.add('show');
+    document.getElementById('musicPlayer').classList.remove('hide');
+    revealHeroHearts();
+    toast('Welcome home ❤️');
+  }, prefersReduced? 50 : 900);
+}
+
+/* =========================================================
+   MUSIC PLAYER
+   ========================================================= */
+const bgAudio = document.getElementById('bgAudio');
+const playPauseBtn = document.getElementById('playPauseBtn');
+const muteBtn = document.getElementById('muteBtn');
+const volRange = document.getElementById('volRange');
+bgAudio.volume = 0.6;
+let musicStarted = false;
+
+function fadeInAudio(){
+  bgAudio.volume = 0;
+  bgAudio.play().catch(()=>{ toast('Add your mp3 to audio/hazaron-mein-meri-behan.mp3 to hear music 🎵'); });
+  let v = 0;
+  const target = parseFloat(volRange.value);
+  const iv = setInterval(()=>{
+    v += 0.05;
+    bgAudio.volume = Math.min(v, target);
+    if(v >= target) clearInterval(iv);
+  }, 80);
+}
+
+playPauseBtn.addEventListener('click', ()=>{
+  if(bgAudio.paused){
+    if(!musicStarted){ fadeInAudio(); musicStarted = true; }
+    else bgAudio.play().catch(()=>{});
+    playPauseBtn.textContent = '⏸️';
+  } else {
+    bgAudio.pause();
+    playPauseBtn.textContent = '▶️';
+  }
+});
+muteBtn.addEventListener('click', ()=>{
+  bgAudio.muted = !bgAudio.muted;
+  muteBtn.textContent = bgAudio.muted ? '🔇' : '🔊';
+});
+volRange.addEventListener('input', ()=>{ bgAudio.volume = parseFloat(volRange.value); });
+
+/* =========================================================
+   NAV: scroll progress, scrolled bg, mobile menu
+   ========================================================= */
+const scrollProgress = document.getElementById('scrollProgress');
+const mainNav = document.getElementById('mainNav');
+const backToTop = document.getElementById('backToTop');
+window.addEventListener('scroll', ()=>{
+  const h = document.documentElement;
+  const pct = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+  scrollProgress.style.width = pct + '%';
+  mainNav.classList.toggle('scrolled', h.scrollTop > 40);
+  backToTop.classList.toggle('show', h.scrollTop > 500);
+});
+backToTop.addEventListener('click', ()=> window.scrollTo({top:0, behavior: prefersReduced ? 'auto':'smooth'}));
+
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+const menuOverlay = document.getElementById('menuOverlay');
+function toggleMenu(open){
+  mobileMenu.classList.toggle('open', open);
+  menuOverlay.classList.toggle('open', open);
+}
+hamburger.addEventListener('click', ()=> toggleMenu(!mobileMenu.classList.contains('open')));
+menuOverlay.addEventListener('click', ()=> toggleMenu(false));
+mobileMenu.querySelectorAll('a').forEach(a=> a.addEventListener('click', ()=> toggleMenu(false)));
+
+document.getElementById('startCelebrationBtn').addEventListener('click', ()=>{
+  document.getElementById('celebration').scrollIntoView({behavior: prefersReduced?'auto':'smooth'});
+});
+
+/* =========================================================
+   HERO FLOATING HEARTS
+   ========================================================= */
+function revealHeroHearts(){
+  const layer = document.getElementById('heroHearts');
+  const hearts = ['❤️','💕','💖','💗'];
+  for(let i=0;i<14;i++){
+    const h = document.createElement('span');
+    h.className = 'float-heart';
+    h.textContent = hearts[Math.floor(Math.random()*hearts.length)];
+    h.style.left = Math.random()*100+'%';
+    h.style.setProperty('--drift', (Math.random()*80-40)+'px');
+    h.style.animationDuration = (6+Math.random()*8)+'s';
+    h.style.animationDelay = (Math.random()*6)+'s';
+    layer.appendChild(h);
+  }
+}
+
+/* =========================================================
+   GALLERY
+   ========================================================= */
+const galleryData = [
+  {c1:'#e94584', c2:'#c8355a', ar:'4/5', title:'बचपन की मस्ती', cap:'बचपन की मस्ती ❤️'},
+  {c1:'#6b3fa0', c2:'#c22a68', ar:'1/1', title:'राखी का दिन', cap:'राखी का त्योहार 🧵'},
+  {c1:'#d9a5a0', c2:'#e94584', ar:'4/3', title:'फैमिली फंक्शन', cap:'परिवार के साथ पल'},
+  {c1:'#f0c05a', c2:'#c8355a', ar:'1/1', title:'हंसी मज़ाक', cap:'खिलखिलाती हंसी 😄'},
+  {c1:'#3c1e63', c2:'#e94584', ar:'4/5', title:'त्योहार की रौनक', cap:'त्योहारों की रौनक'},
+  {c1:'#c22a68', c2:'#6b3fa0', ar:'1/1', title:'साथ का सफर', cap:'भाई-बहन का साथ ❤️'},
+];
+const galleryGrid = document.getElementById('galleryGrid');
+galleryData.forEach((g, i)=>{
+  const item = document.createElement('div');
+  item.className = 'gallery-item';
+  item.innerHTML = `<div class="ph" style="--c1:${g.c1}; --c2:${g.c2}; --ar:${g.ar};">📷<br>images/photo${i+1}.jpg</div><div class="cap hi">${g.cap}</div>`;
+  item.addEventListener('click', ()=> openLightbox(i));
+  galleryGrid.appendChild(item);
+});
+
+const lightbox = document.getElementById('lightbox');
+const lbInner = document.getElementById('lbInner');
+let lbIndex = 0;
+function openLightbox(i){
+  lbIndex = i;
+  renderLightbox();
+  lightbox.classList.add('open');
+}
+function renderLightbox(){
+  const g = galleryData[lbIndex];
+  lbInner.style.background = `linear-gradient(145deg, ${g.c1}, ${g.c2})`;
+  lbInner.innerHTML = `📷<br>${g.cap}<br><span style="font-size:.8rem; opacity:.8;">images/photo${lbIndex+1}.jpg</span>`;
+}
+document.getElementById('lbClose').addEventListener('click', ()=> lightbox.classList.remove('open'));
+lightbox.addEventListener('click', (e)=>{ if(e.target===lightbox) lightbox.classList.remove('open'); });
+document.getElementById('lbPrev').addEventListener('click', ()=>{ lbIndex = (lbIndex-1+galleryData.length)%galleryData.length; renderLightbox(); });
+document.getElementById('lbNext').addEventListener('click', ()=>{ lbIndex = (lbIndex+1)%galleryData.length; renderLightbox(); });
+document.addEventListener('keydown', (e)=>{
+  if(!lightbox.classList.contains('open')) return;
+  if(e.key==='Escape') lightbox.classList.remove('open');
+  if(e.key==='ArrowLeft') document.getElementById('lbPrev').click();
+  if(e.key==='ArrowRight') document.getElementById('lbNext').click();
+});
+
+/* =========================================================
+   QUOTES CAROUSEL
+   ========================================================= */
+const quotes = [
+  "बहन वो होती है जो बचपन की शरारतों से लेकर जिंदगी की परेशानियों तक साथ रहती है।",
+  "दुनिया चाहे कितनी भी बड़ी हो जाए, भाई के लिए बहन हमेशा छोटी सी प्यारी बच्ची रहती है।",
+  "दूरी सिर्फ शहरों के बीच होती है, दिलों के बीच नहीं।",
+  "रक्षा बंधन सिर्फ धागा नहीं, यह वादा है साथ निभाने का।",
+  "बहन की मुस्कान से बड़ी कोई दौलत नहीं।"
+];
+let qIndex = 0;
+const quoteText = document.getElementById('quoteText');
+const quoteCounter = document.getElementById('quoteCounter');
+function renderQuote(){
+  quoteText.textContent = quotes[qIndex];
+  quoteCounter.textContent = `${qIndex+1} / ${quotes.length}`;
+}
+renderQuote();
+document.getElementById('quotePrev').addEventListener('click', ()=>{ qIndex=(qIndex-1+quotes.length)%quotes.length; renderQuote(); resetQuoteAuto(); });
+document.getElementById('quoteNext').addEventListener('click', ()=>{ qIndex=(qIndex+1)%quotes.length; renderQuote(); resetQuoteAuto(); });
+let quoteAuto = setInterval(()=>{ qIndex=(qIndex+1)%quotes.length; renderQuote(); }, 5000);
+function resetQuoteAuto(){ clearInterval(quoteAuto); quoteAuto = setInterval(()=>{ qIndex=(qIndex+1)%quotes.length; renderQuote(); }, 5000); }
+
+/* =========================================================
+   FX ENGINE (confetti / fireworks / hearts / sparkle) — used site-wide
+   ========================================================= */
+const fxCanvas = document.getElementById('fxCanvas');
+const fxCtx = fxCanvas.getContext('2d');
+function resizeFx(){ fxCanvas.width = window.innerWidth; fxCanvas.height = window.innerHeight; }
+resizeFx();
+window.addEventListener('resize', resizeFx);
+let fxParticles = [];
+let fxRunning = false;
+function fxLoop(){
+  fxCtx.clearRect(0,0,fxCanvas.width, fxCanvas.height);
+  fxParticles.forEach(p=>{
+    p.x += p.vx; p.y += p.vy;
+    if(p.gravity) p.vy += 0.05;
+    p.life -= p.decay;
+    p.rot = (p.rot||0) + (p.vr||0);
+    if(p.life>0){
+      fxCtx.save();
+      fxCtx.globalAlpha = Math.max(p.life,0);
+      fxCtx.translate(p.x,p.y);
+      fxCtx.rotate(p.rot);
+      if(p.type==='heart'){
+        fxCtx.font = `${p.size}px serif`;
+        fxCtx.fillText('❤', -p.size/2, p.size/2);
+      } else if(p.type==='confetti'){
+        fxCtx.fillStyle = p.color;
+        fxCtx.fillRect(-p.size/2,-p.size/2,p.size,p.size*0.5);
+      } else if(p.type==='spark'){
+        fxCtx.fillStyle = p.color;
+        fxCtx.beginPath(); fxCtx.arc(0,0,p.size,0,Math.PI*2); fxCtx.fill();
+      } else {
+        fxCtx.fillStyle = p.color;
+        fxCtx.beginPath(); fxCtx.arc(0,0,p.size,0,Math.PI*2); fxCtx.fill();
+      }
+      fxCtx.restore();
+    }
+  });
+  fxParticles = fxParticles.filter(p=>p.life>0);
+  if(fxParticles.length>0){
+    requestAnimationFrame(fxLoop);
+  } else {
+    fxRunning = false;
+  }
+}
+function ensureFxLoop(){ if(!fxRunning){ fxRunning = true; requestAnimationFrame(fxLoop); } }
+
+const FX_COLORS = ['#e94584','#c8355a','#6b3fa0','#f0c05a','#ffd97a','#fff','#d9a5a0'];
+
+function launchConfettiBurst(){
+  for(let i=0;i<90;i++){
+    fxParticles.push({
+      x:Math.random()*fxCanvas.width, y:-20, vx:(Math.random()-0.5)*2, vy:2+Math.random()*3,
+      gravity:true, decay:0.006+Math.random()*0.006, size:6+Math.random()*6,
+      color:FX_COLORS[Math.floor(Math.random()*FX_COLORS.length)], type:'confetti', rot:Math.random(), vr:(Math.random()-0.5)*0.2, life:1
+    });
+  }
+  ensureFxLoop();
+}
+function launchFireworks(){
+  const count = 4;
+  for(let f=0; f<count; f++){
+    setTimeout(()=>{
+      const cx = fxCanvas.width*(0.2+Math.random()*0.6);
+      const cy = fxCanvas.height*(0.2+Math.random()*0.35);
+      for(let i=0;i<70;i++){
+        const angle = Math.random()*Math.PI*2;
+        const speed = 2+Math.random()*5;
+        fxParticles.push({
+          x:cx, y:cy, vx:Math.cos(angle)*speed, vy:Math.sin(angle)*speed, gravity:true,
+          decay:0.012+Math.random()*0.01, size:2+Math.random()*3,
+          color:FX_COLORS[Math.floor(Math.random()*FX_COLORS.length)], type:'spark', life:1
+        });
+      }
+      ensureFxLoop();
+    }, f*350);
+  }
+}
+function launchHearts(){
+  for(let i=0;i<40;i++){
+    fxParticles.push({
+      x:Math.random()*fxCanvas.width, y:fxCanvas.height+20, vx:(Math.random()-0.5)*1.2, vy:-(1.5+Math.random()*2.5),
+      decay:0.006+Math.random()*0.006, size:16+Math.random()*18, color:'#e94584', type:'heart', life:1
+    });
+  }
+  ensureFxLoop();
+}
+function launchSparkle(){
+  for(let i=0;i<100;i++){
+    fxParticles.push({
+      x:fxCanvas.width/2, y:fxCanvas.height/2, vx:(Math.random()-0.5)*10, vy:(Math.random()-0.5)*10,
+      decay:0.02+Math.random()*0.02, size:1.5+Math.random()*2.5,
+      color:FX_COLORS[Math.floor(Math.random()*FX_COLORS.length)], type:'spark', life:1
+    });
+  }
+  ensureFxLoop();
+}
+function fullCelebration(){
+  launchConfettiBurst();
+  launchFireworks();
+  setTimeout(launchHearts, 300);
+  setTimeout(launchSparkle, 600);
+}
+
+document.querySelectorAll('[data-fx]').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    const fx = btn.dataset.fx;
+    if(fx==='fireworks') launchFireworks();
+    if(fx==='confetti') launchConfettiBurst();
+    if(fx==='hearts') launchHearts();
+    if(fx==='sparkle') launchSparkle();
+    if(fx==='full') fullCelebration();
+  });
+});
+document.getElementById('celebrateBigBtn').addEventListener('click', ()=>{ fullCelebration(); toast('जश्न शुरू! 🎉'); });
+
+/* =========================================================
+   VIRTUAL RAKHI
+   ========================================================= */
+const tieRakhiBtn = document.getElementById('tieRakhiBtn');
+tieRakhiBtn.addEventListener('click', ()=>{
+  document.getElementById('sisterHand').classList.add('moved');
+  document.getElementById('brotherHand').classList.add('moved');
+  setTimeout(()=> document.getElementById('rakhiThread').classList.add('show'), 700);
+  setTimeout(()=> document.getElementById('rakhiGlow').classList.add('show'), 1300);
+  setTimeout(()=>{
+    document.getElementById('rakhiLine1').classList.add('show');
+    launchHearts();
+  }, 1900);
+  setTimeout(()=>{
+    document.getElementById('rakhiLine2').classList.add('show');
+    launchFireworks();
+  }, 2500);
+  tieRakhiBtn.disabled = true;
+  tieRakhiBtn.style.opacity = '.6';
+});
+
+/* =========================================================
+   DISTANCE — rain
+   ========================================================= */
+(function initRain(){
+  const scene = document.getElementById('distanceScene');
+  for(let i=0;i<40;i++){
+    const d = document.createElement('div');
+    d.className='rain-drop';
+    d.style.left = Math.random()*100+'%';
+    d.style.animationDuration = (0.6+Math.random()*0.8)+'s';
+    d.style.animationDelay = (Math.random()*2)+'s';
+    scene.appendChild(d);
+  }
+})();
+
+/* =========================================================
+   MEMORIES TIMELINE
+   ========================================================= */
+const memories = [
+  {year:'बचपन', title:'बचपन की शरारतें', c1:'#e94584', c2:'#c8355a', desc:'साथ खेलना, लड़ना और फिर हंस पड़ना।'},
+  {year:'स्कूल के दिन', title:'स्कूल की यादें', c1:'#6b3fa0', c2:'#3c1e63', desc:'साथ स्कूल जाना और होमवर्क में मदद।'},
+  {year:'त्योहार', title:'हर राखी साथ में', c1:'#f0c05a', c2:'#c8355a', desc:'हर साल राखी बांधना और मिठाई खिलाना।'},
+  {year:'बड़े होकर', title:'ज़िंदगी की उलझनें', c1:'#d9a5a0', c2:'#6b3fa0', desc:'हर मुश्किल में एक-दूसरे का साथ।'},
+  {year:'आज', title:'दूर होकर भी करीब', c1:'#c22a68', c2:'#e94584', desc:'दूरी है, पर प्यार वैसा ही है।'},
+];
+const timelineList = document.getElementById('timelineList');
+memories.forEach(m=>{
+  const card = document.createElement('div');
+  card.className='tl-card';
+  card.innerHTML = `
+    <div class="tl-year hi">${m.year}</div>
+    <div class="tl-thumb" style="background:linear-gradient(135deg, ${m.c1}, ${m.c2});">📷</div>
+    <h3 class="hi">${m.title}</h3>
+    <p class="hi">${m.desc}</p>`;
+  timelineList.appendChild(card);
+});
+
+/* =========================================================
+   GIFTS
+   ========================================================= */
+const gifts = [
+  {emoji:'💌', label:'Secret Letter', msg:'तुम्हारे लिए एक गुप्त संदेश: तुम मेरी सबसे बड़ी खुशी हो। ❤️'},
+  {emoji:'🍫', label:'Virtual Chocolate', msg:'यह लो एक वर्चुअल चॉकलेट — तुम्हारी पसंदीदा! 🍫❤️'},
+  {emoji:'🌸', label:'Virtual Flower', msg:'तुम्हारे लिए एक खूबसूरत फूल, ठीक तुम्हारी तरह। 🌸'},
+  {emoji:'🧵', label:'Rakhi', msg:'दूर से भेजी एक प्यारी राखी — दिल से बंधी हुई। 🧵❤️'},
+  {emoji:'🎁', label:'Surprise Message', msg:'सरप्राइज़: तुम दुनिया की सबसे अच्छी बहन हो! 🎉'},
+];
+const giftsGrid = document.getElementById('giftsGrid');
+const giftReveal = document.getElementById('giftReveal');
+gifts.forEach(g=>{
+  const box = document.createElement('div');
+  box.className='gift-box glass';
+  box.innerHTML = `<span class="gift-emoji">${g.emoji}</span><span class="gift-label hi">${g.label}</span>`;
+  box.addEventListener('click', ()=>{
+    box.classList.remove('shake'); void box.offsetWidth; box.classList.add('shake');
+    setTimeout(()=>{
+      giftReveal.textContent = g.msg;
+      giftReveal.classList.add('show');
+      launchSparkle();
+    }, 350);
+  });
+  giftsGrid.appendChild(box);
+});
+
+/* =========================================================
+   LETTER — typewriter
+   ========================================================= */
+const letterText = `प्यारी रितिका,
+
+आज राखी है, और मैं तुम्हारे पास नहीं हूँ, पर मेरा दिल हमेशा तुम्हारे साथ है।
+
+याद है बचपन में हम कैसे लड़ते थे, फिर मिनटों में हंस पड़ते थे? वो दिन आज भी सबसे प्यारे हैं।
+
+दूरी ने हमें अलग किया है, पर हमारा रिश्ता कभी कमज़ोर नहीं हुआ। जब भी तुम्हें ज़रूरत हो, मैं हमेशा एक कॉल दूर हूँ।
+
+तुमने हमेशा मुझे संभाला है, मेरा साथ दिया है। आज मैं वादा करता हूँ — चाहे जितनी दूरी हो, मैं हमेशा तुम्हारे लिए मौजूद रहूँगा।
+
+Happy Raksha Bandhan, मेरी प्यारी बहन। तुम्हें बहुत सारा प्यार। ❤️`;
+
+const letterBody = document.getElementById('letterBody');
+let typeTimer;
+function typeLetter(){
+  clearTimeout(typeTimer);
+  letterBody.textContent = '';
+  let i = 0;
+  function tick(){
+    if(i <= letterText.length){
+      letterBody.textContent = letterText.slice(0,i);
+      i += prefersReduced ? letterText.length : 2;
+      typeTimer = setTimeout(tick, prefersReduced ? 0 : 18);
+    }
+  }
+  tick();
+}
+document.getElementById('replayLetterBtn').addEventListener('click', typeLetter);
+
+/* Trigger typewriter when letter section enters view */
+const letterObserver = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      typeLetter();
+      letterObserver.disconnect();
+    }
+  });
+}, {threshold:0.35});
+letterObserver.observe(document.getElementById('letter'));
+
+/* =========================================================
+   SURPRISE SECTION
+   ========================================================= */
+document.getElementById('finalSurpriseBtn').addEventListener('click', ()=>{
+  document.getElementById('bigHeart').classList.add('show');
+  fullCelebration();
+  if(!bgAudio.paused){ bgAudio.volume = Math.min(1, bgAudio.volume + 0.2); }
+  setTimeout(()=> document.getElementById('finalMsg').classList.add('show'), 500);
+  setTimeout(launchFireworks, 900);
+});
+document.getElementById('wishBtn').addEventListener('click', ()=>{
+  toast('🌟 तुम्हारी विश दिल तक पहुंच गई ❤️');
+  launchSparkle();
+});
+document.getElementById('sendRakhiBtn').addEventListener('click', ()=>{
+  toast('🧵 राखी भेज दी गई — दिल से दिल तक ❤️');
+  launchHearts();
+});
+document.getElementById('shareBtn').addEventListener('click', async ()=>{
+  const shareData = {
+    title: 'Happy Raksha Bandhan ❤️',
+    text: `Happy Raksha Bandhan ${SISTER_NAME}! एक खास सरप्राइज़ तुम्हारे लिए।`,
+    url: window.location.href
+  };
+  if(navigator.share){
+    try{ await navigator.share(shareData); } catch(e){}
+  } else {
+    try{
+      await navigator.clipboard.writeText(shareData.url);
+      toast('Link copied! 🔗');
+    }catch(e){ toast('Share not supported on this browser'); }
+  }
+});
+
+/* =========================================================
+   CURSOR SPARKLE (desktop only, respects reduced motion)
+   ========================================================= */
+if(!prefersReduced && window.matchMedia('(hover:hover)').matches){
+  const sparkle = document.getElementById('cursorSparkle');
+  let sparkleActive = false;
+  document.addEventListener('mousemove', (e)=>{
+    sparkle.style.left = (e.clientX-4)+'px';
+    sparkle.style.top = (e.clientY-4)+'px';
+    sparkle.style.opacity = '0.9';
+    clearTimeout(sparkleActive);
+    sparkleActive = setTimeout(()=> sparkle.style.opacity='0', 250);
+  });
+}
+
+/* =========================================================
+   SCROLL REVEAL for sections (fade/slide up)
+   ========================================================= */
+const revealObserver = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.style.opacity = '1';
+      entry.target.style.transform='translateY(0)';
+    }
+  });
+}, {threshold:0.12});
+document.querySelectorAll('.section').forEach(sec=>{
+  if(sec.id==='home') return;
+  sec.style.opacity='0';
+  sec.style.transform='translateY(28px)';
+  sec.style.transition = prefersReduced ? 'none' : 'opacity .9s ease, transform .9s ease';
+  revealObserver.observe(sec);
+});
+
+/* Keyboard: focus password on load for accessibility */
+window.addEventListener('DOMContentLoaded', ()=> pwInput && pwInput.focus());
+</script>
+</body>
+</html>
